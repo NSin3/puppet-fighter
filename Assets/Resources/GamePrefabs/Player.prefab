@@ -59,6 +59,7 @@ MonoBehaviour:
   armsStringLength: 1.2
   legsStringLength: 2.4
   tensionMultiplier: 40
+  modelRightArmJoint: {fileID: 7104572086346652225}
 --- !u!114 &2793684115013177155
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -244,5 +245,10 @@ PrefabInstance:
 --- !u!4 &4128720720470883352 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 90fe39e2a96ff8e479ff27ec8998eccf, type: 3}
+  m_PrefabInstance: {fileID: 4523462183304780787}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7104572086346652225 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6655777400033526194, guid: 90fe39e2a96ff8e479ff27ec8998eccf, type: 3}
   m_PrefabInstance: {fileID: 4523462183304780787}
   m_PrefabAsset: {fileID: 0}

@@ -42,7 +42,7 @@ public class MarionetteControl : MonoBehaviour
 
     GameObject modelCenterJoint;
     GameObject modelLeftArmJoint;
-    GameObject modelRightArmJoint;
+    public GameObject modelRightArmJoint;
     GameObject modelLeftLegJoint;
     GameObject modelRightLegJoint;
 

@@ -228,6 +228,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1181776122 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5293979959716378771, guid: 7e15ae1da6fa3c646b2c9351a44ec5d0, type: 3}
+  m_PrefabInstance: {fileID: 8251609546065681184}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1181776127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181776122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 705633eea20b8c64b81d3cf326a2c804, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objRigidbody: {fileID: 0}
+  marionette: {fileID: 0}
+  throwForce: 50
+  dropTime: 10
+  handOffset: {x: 0, y: 0, z: 0.2}
 --- !u!1 &1966612875
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,7 +563,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5293979959716378771, guid: 7e15ae1da6fa3c646b2c9351a44ec5d0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1181776127}
   m_SourcePrefab: {fileID: 100100000, guid: 7e15ae1da6fa3c646b2c9351a44ec5d0, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
